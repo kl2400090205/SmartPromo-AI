@@ -1,0 +1,27 @@
+{
+  "name": "01bf5b5c-01d7-41e0-a2d2-40723aa5a252",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.468.0",
+    "recharts": "2.15.4",
+    "react-router-dom": "6.28.0",
+    "axios": "1.7.9"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "oxlint": "^1.94.0",
+    "vite": "5.4.10"
+  }
+}
